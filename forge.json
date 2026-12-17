@@ -1,4 +1,5 @@
 {
+    "version": "v2",
     "name": "Enum",
     "type": "Library",
     "execute": {
@@ -7,9 +8,9 @@
             "src/Definitions/TakeItemActionType.lua"
         ]
     },
-    "files": {
-        "/Mods/SampleCommon/CoreScripts/ClassesImplementation.lua": 100,
-		"src/EnumFactory.lua": 20,
+    "ScriptFileRefs": {
+		"/Mods/SampleCommon/CoreScripts/ClassesImplementation.lua": 100,
+        "src/EnumFactory.lua": 20,
         "src/Definitions/TakeItemActionType.lua": 19
     }
 }
